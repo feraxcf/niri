@@ -53,4 +53,7 @@ binds {
     Mod+Shift+F { toggle-windowed-fullscreen; }
     Mod+Shift+S { screenshot; }
     Mod+G { set-window-width "66.6%"; }
+    
+    Mod+Questiondown { spawn-sh "~/.config/niri/scripts/outputs/focus.sh"; }
+    
 }
