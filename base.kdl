@@ -16,6 +16,7 @@ screenshot-path "~/images/screenshots/sst_%Y_%m_%d@%H:%M:%S.png"
 
 // Windows
 window-rule {
+    draw-border-with-background false
     geometry-corner-radius 8
     clip-to-geometry true
 }
