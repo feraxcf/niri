@@ -111,6 +111,7 @@ window-rule { // File picker
 layer-rule { // Block out from screencasts.
     match namespace=r#"noctalia-notifications.*"#
     match namespace=r#"noctalia-notification"#
+    match namespace="noctalia-panel"
     
     opacity 1.0
     block-out-from "screencast"
@@ -118,7 +119,7 @@ layer-rule { // Block out from screencasts.
 
     background-effect {
         xray false
-        blur true
+        blur false
     }
 }
 
